@@ -1,0 +1,12 @@
+{
+  "name": "atlas-host",
+  "version": "0.5.7",
+  "private": true,
+  "description": "AtlasHost v0.5.7 - final lifecycle reliability pass",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
